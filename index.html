@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Company Video Desk</title>
+<meta name="description" content="AI Company Video Desk は、運営者が自分の YouTube チャンネルへ動画を予約投稿し、再生数などの統計を確認するための、運営者専用ツールです。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="site"><a href="./">AI Company Video Desk</a>
+<nav><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav></header>
+
+<h1>AI Company Video Desk</h1>
+<p>AI Company Video Desk は、運営者（GitHub: yanagi-uchi）が<strong>自分で運営する YouTube チャンネルだけ</strong>に使う、投稿と分析のための個人用ツールです。
+一般の利用者向けのサービスではなく、利用登録やログインの受付はしていません。</p>
+
+<h2>できること</h2>
+<ul>
+<li>運営者が作った動画を、自分のチャンネルへ非公開でアップロードし、タイトル・説明・字幕・公開日時を設定して予約公開する。</li>
+<li>新しく作ったチャンネルのバナー画像と説明文を設定する。チャンネル内の再生リストに動画を追加する。</li>
+<li>自分のチャンネルと動画の再生回数・視聴時間・平均視聴率・登録者の増減・流入元などを読み取り、次の動画づくりに生かす。</li>
+</ul>
+<p>この機能は <strong>YouTube API サービス</strong>（YouTube Data API v3、YouTube Analytics API）を使っています。
+利用には <a href="https://www.youtube.com/t/terms">YouTube 利用規約</a> と <a href="https://www.google.com/policies/privacy">Google プライバシーポリシー</a> が適用されます。</p>
+
+<h2>データの扱い（要点）</h2>
+<div class="card">
+<ul>
+<li>読み取るのは、認可した運営者自身のチャンネルと動画の情報と統計だけです。視聴者個人を特定する情報やコメント本文は取得しません。</li>
+<li>データは運営者の PC 1 台にだけ保存し、販売・広告には使いません。認証情報（トークン）は Windows の暗号化（DPAPI）で保存します。</li>
+<li>アクセスはいつでも <a href="https://security.google.com/settings/security/permissions">Google のアカウント設定</a> から取り消せます。</li>
+</ul>
+<p>詳しくは <a href="privacy.html">プライバシーポリシー</a> と <a href="terms.html">利用規約</a> をご覧ください。</p>
+</div>
+
+<h2>English</h2>
+<p>AI Company Video Desk is a private tool that its operator (GitHub: yanagi-uchi) uses only for the operator's own YouTube channels:
+scheduled uploads of the operator's videos (title, description, captions, publish time), channel banner/description setup, playlist additions,
+and reading the channels' own statistics and YouTube Analytics reports. It is not offered to the public and has no sign-up.
+It uses YouTube API Services; see the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>,
+the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>, our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+
+<h2>お問い合わせ / Contact</h2>
+<p><a href="https://github.com/yanagi-uchi/yanagi-uchi.github.io/issues">GitHub の Issues</a> からご連絡ください。</p>
+
+<footer>AI Company Video Desk ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="terms.html">利用規約</a></footer>
+</main>
+</body>
+</html>

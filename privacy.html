@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | AI Company Video Desk</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="site"><a href="./">AI Company Video Desk</a>
+<nav><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav></header>
+
+<h1>プライバシーポリシー</h1>
+<p class="muted">制定：2026年12月14日</p>
+
+<p>AI Company Video Desk（以下「本ツール」）は、運営者（GitHub: yanagi-uchi）が自分で運営する YouTube チャンネルのためだけに使う個人用ツールです。
+本ツールは <strong>YouTube API サービス</strong>（YouTube Data API v3、YouTube Analytics API）を使用しています。
+YouTube API サービスを通じて得たデータには <a href="https://www.google.com/policies/privacy">Google プライバシーポリシー</a> も適用されます。</p>
+
+<h2>1. 取得する情報</h2>
+<p>Google アカウントで本ツールを認可した運営者自身の、次の情報だけを取得します。</p>
+<table>
+<tr><th>権限（スコープ）</th><th>使う目的</th></tr>
+<tr><td>youtube</td><td>動画のアップロード、タイトル・説明・公開設定・公開日時・サムネイルの設定、再生リストへの追加、新しいチャンネルのバナーと説明文の設定</td></tr>
+<tr><td>youtube.force-ssl</td><td>動画への字幕ファイルの追加</td></tr>
+<tr><td>youtube.readonly</td><td>自分のチャンネルの ID・名前・ハンドル、自分の動画の一覧・状態・公開日時・再生回数・高評価数・コメント数の読み取り</td></tr>
+<tr><td>yt-analytics.readonly</td><td>自分のチャンネルと動画の再生回数、視聴時間、平均視聴時間・平均視聴率、登録者の増減、高評価・共有・コメントの件数、日別の再生回数、流入元の種類の読み取り</td></tr>
+</table>
+<p>視聴者個人を特定できる情報、コメントの本文、他人のチャンネルの非公開情報は取得しません。</p>
+
+<h2>2. 利用の目的</h2>
+<p>取得した情報は、運営者自身のチャンネルへの予約投稿と、動画の改善のための分析（どの題材・長さがよく見られたかの比較）にだけ使います。
+広告配信、データの販売、他人のチャンネルの調査には使いません。</p>
+
+<h2>3. 保存の方法と期間</h2>
+<ul>
+<li>データは運営者の Windows PC 1 台の中にだけ保存します。本ツール用のサーバーやクラウドのデータベースはありません。</li>
+<li>Google の認証情報（リフレッシュトークン）は Windows のデータ保護機能（DPAPI）で暗号化して保存し、画面やログには出しません。通信はすべて HTTPS です。</li>
+<li>再生回数などの統計と YouTube Analytics のデータは、認可が有効な間、比較のために保存します。本ツールは1時間ごとに認可が有効かを確かめ、統計は毎日取り直します。</li>
+<li>その他の API データ（動画の状態など）は、取得から30日以内に取り直すか削除します。</li>
+</ul>
+
+<h2>4. 第三者への提供</h2>
+<ul>
+<li>取得したデータを販売したり、広告事業者などの第三者に提供したりしません。</li>
+<li>運営者は分析の補助として AI アシスタント（Anthropic 社の Claude、OpenAI 社の ChatGPT）を使っており、運営者自身のチャンネルの統計の集計結果をこれらに読み込ませることがあります。認証情報（トークン・クライアント情報）を渡すことはありません。</li>
+<li>法令に基づく開示が必要な場合を除き、上記以外に提供しません。</li>
+</ul>
+
+<h2>5. アクセスの取り消し</h2>
+<p>本ツールへのアクセスは、いつでも <a href="https://security.google.com/settings/security/permissions">Google アカウントのセキュリティ設定（サードパーティのアクセス）</a> から取り消せます。
+取り消された場合、本ツールはそのアカウントの API データを30日以内に削除します。</p>
+
+<h2>6. 削除の依頼</h2>
+<p>保存しているデータの削除を希望する場合は、下の連絡先からご依頼ください。確認後、7日以内に削除します。</p>
+
+<h2>7. 変更</h2>
+<p>本ポリシーを変更するときは、このページを更新し、制定・改定日を記載します。</p>
+
+<h2>8. お問い合わせ</h2>
+<p><a href="https://github.com/yanagi-uchi/yanagi-uchi.github.io/issues">GitHub の Issues</a> からご連絡ください。</p>
+
+<h2>English summary</h2>
+<p>AI Company Video Desk uses YouTube API Services (YouTube Data API v3 and YouTube Analytics API). It accesses only the authorizing operator's own channel and video data
+(channel ID/title/handle, video list, status, publish time, view/like/comment counts, and YouTube Analytics metrics such as views, watch time, average view percentage,
+subscribers gained/lost and traffic source types) to schedule the operator's uploads and analyse their performance. It does not collect viewers' personal data or comment text.
+Data is stored only on the operator's PC; the refresh token is encrypted with Windows DPAPI. Statistics and Analytics data are kept while authorization remains valid (checked hourly);
+other API data is refreshed or deleted within 30 days. Data is not sold or shared with advertisers; the operator may load aggregated statistics of the operator's own channels
+into AI assistants (Anthropic Claude, OpenAI ChatGPT) for analysis, never credentials. You can revoke access at any time at
+<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>; data is deleted within 30 days of revocation,
+and within 7 days of a deletion request. See also the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>.
+Contact: <a href="https://github.com/yanagi-uchi/yanagi-uchi.github.io/issues">GitHub Issues</a>.</p>
+
+<footer><a href="./">AI Company Video Desk</a> ・ <a href="terms.html">利用規約</a></footer>
+</main>
+</body>
+</html>
